@@ -1,12 +1,13 @@
-test version: v5.2.0  \\
-增加测试基准：  (INT_TYPE)((double) num / (double)div)   命名为 system_f \\
-原始代码中 system标签测试基准为  num / div  \\
-algo 生成的函数方式（0/1/2）： "[STYLE] in [MACRO, TEMPLATE, CONST_FUNC]"  \\
+test version: v5.2.0  
+
+增加测试基准：  (INT_TYPE)((double) num / (double)div)   命名为 system_f  
+原始代码中 system标签测试基准为  num / div  
+algo 生成的函数方式（0/1/2）： "[STYLE] in [MACRO, TEMPLATE, CONST_FUNC]"  
 #结论(unit: ns)
-dividor生成用时 1000~1390  \\
-1. double优化节省50%时间 \\
+dividor生成用时 1000~1390  
+1. double优化节省50%时间  
 2. 由于有算子生成时间，对于编译期确定的分母，libdivde始终有优势；对于运行时分母，叠加算子生成时间，int64的除法使用libdivide才有优势；否则直接使用浮点数除法更快
-详细结果\\
+详细结果  
                    === libdivide u16 benchmark ===
      #     system   system_f     scalar     scl_bf     vector     vec_bf      gener   algo
      2   2231.598   1115.799    392.914    988.007     55.313     68.665   1392.365    0
