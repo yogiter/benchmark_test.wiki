@@ -63,17 +63,17 @@ double fast_atof(const char *str) {
 ##基准测试结果
 
 ASCII 数据测试 (2.09808 MB)
-|方法	|速度 (MB/s) |	吞吐量 (Mfloat/s)	| 误差范围 |
-|netlib	| 270.11	| 12.87	+/- 1.0% |
-|doubleconversion	| 247.44	| 11.79	+/- 1.0% |
-|strtod	| 181.26	| 8.64	+/- 0.9% |
+|方法	|速度 (MB/s) |	吞吐量 (Mfloat/s)	| 误差范围 |  
+|netlib	| 270.11	| 12.87	+/- 1.0% |  
+|doubleconversion	| 247.44	| 11.79	+/- 1.0% |  
+|strtod	| 181.26	| 8.64	+/- 0.9% |  
 |abseil	| 599.27	| 28.56	+/- 7.0% | 
-|fastfloat	| 1061.73	| 50.60	+/- 2.8% |
-|from_chars	| 952.04	| 45.38	+/- 3.3% |
-|fast_atof	| 1169.92	| 55.76	+/- 2.6% |
+|fastfloat	| 1061.73	| 50.60	+/- 2.8% |  
+|from_chars	| 952.04	| 45.38	+/- 3.3% |  
+|fast_atof	| 1169.92	| 55.76	+/- 2.6% |  
 
 ##UTF-16 数据测试 (4.19617 MB)
 
-|方法	|v速度 (MB/s)	| 吞吐量 (Mfloat/s)	| 误差范围 |
-|doubleconversion	| 495.93	| 11.82	+/- 2.1% |
-|fastfloat	| 1985.81 |	47.32	+/- 5.6% |
+|方法	|v速度 (MB/s)	| 吞吐量 (Mfloat/s)	| 误差范围 |  
+|doubleconversion	| 495.93	| 11.82	+/- 2.1% |  
+|fastfloat	| 1985.81 |	47.32	+/- 5.6% |  
