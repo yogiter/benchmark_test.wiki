@@ -40,29 +40,31 @@ double fast_atof(const char *str) {
 }
 ```
 
-#性能结论
+#性能结论  
 
 ##简单格式浮点数 (无inf/NaN/科学计数法，可接受误差):  
 
         fast_atof 最快 (与atof有微小差别)
 
-##工业级合规计算:
+##工业级合规计算:  
 
         charconv::from_chars 比 strtod/atof 快4-10倍 
 
-        fast_float 比 from_chars 再快10%
+        fast_float 比 from_chars快10%  
 
-        fast_atof (容忍误差) 比 fast_float 快10%-30%
+        fast_atof (容忍误差) 比 fast_float 快10%-30%  
 
-##计算结果示例
+##计算结果示例  
 
 | 输入字符串 |	fast_atof 结果	| 标准库结果 |
 |"0.29999999999999999"	| 0.30000000000000009992 |	0.29999999999999998890 |
 | "3.14159"	| 3.14159000000000032671 |	3.14158999999999988262 |
 
-##基准测试结果
 
-ASCII 数据测试 (2.09808 MB)
+##基准测试结果  
+
+## ASCII 数据测试 (2.09808 MB)  
+
 |方法	|速度 (MB/s) |	吞吐量 (Mfloat/s)	| 误差范围 |  
 |netlib	| 270.11	| 12.87	+/- 1.0% |  
 |doubleconversion	| 247.44	| 11.79	+/- 1.0% |  
@@ -72,7 +74,7 @@ ASCII 数据测试 (2.09808 MB)
 |from_chars	| 952.04	| 45.38	+/- 3.3% |  
 |fast_atof	| 1169.92	| 55.76	+/- 2.6% |  
 
-##UTF-16 数据测试 (4.19617 MB)
+##UTF-16 数据测试 (4.19617 MB)  
 
 |方法	|v速度 (MB/s)	| 吞吐量 (Mfloat/s)	| 误差范围 |  
 |doubleconversion	| 495.93	| 11.82	+/- 2.1% |  
