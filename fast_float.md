@@ -38,6 +38,7 @@ double fast_atof(const char *str) {
   // 简化处理：忽略科学计数法
   return result * sign;
 }
+```
 
 #性能结论
 
